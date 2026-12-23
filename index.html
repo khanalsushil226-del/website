@@ -1,931 +1,243 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="ne">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Shree Nilgiri Secondary School</title>
-
+    <meta name="description" content="श्री निलगिरी माध्यमिक विद्यालय, हिलिहाङ-५, सुभाङ, पाँचथर — गुणस्तरीय शिक्षा, अनुशासन र विद्यार्थीको सर्वाङ्गीण विकास।">
+    <meta name="theme-color" content="#142f5b">
+    <title>श्री निलगिरी माध्यमिक विद्यालय | Shree Nilgiri Secondary School</title>
+    <link rel="icon" type="image/png" href="logo.png">
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-
-    <!-- ================================
-         HEADER
-    ================================= -->
+    <a class="skip-link" href="#main">मुख्य सामग्रीमा जानुहोस्</a>
 
     <header class="header">
-
-        <div class="school-brand">
-
-            <img src="logo.png" alt="School Logo">
-
-            <div class="school-name">
-
-                <h1><b>श्री निलगिरी माध्यमिक विद्यालय</b></h1>
-
-                <p>हिलिहाङ-५, सुभाङ, पाँचथर, नेपाल</p>
-
+        <div class="header-inner">
+            <div class="school-brand">
+                <img src="logo.png" alt="श्री निलगिरी माध्यमिक विद्यालयको लोगो" width="110" height="110">
+                <div class="school-name">
+                    <h1>श्री निलगिरी माध्यमिक विद्यालय</h1>
+                    <p>हिलिहाङ-५, सुभाङ, पाँचथर, नेपाल</p>
+                </div>
             </div>
 
+            <div class="live-date-box">
+                <h3 id="live-day">आज</h3>
+                <p id="live-date">२०८३ पुष ८ गते</p>
+                <span id="live-time">००:००:०० बजे</span>
+                <small id="academic-session">शैक्षिक सत्र: २०८३</small>
+            </div>
         </div>
-
-
-        <div class="date-box">
-<!-- LIVE DATE & TIME -->
-    <div class="live-date-box">
-        <h3 id="live-day">आज</h3>
-        <p id="live-date">२०८३ भदौ १२ गते</p>
-        <span id="live-time">०६:५७:०० बजे</span>
-        <small>शैक्षिक सत्र: २०८३</small>
-    </div>
-
     </header>
 
-
-
-    <!-- ================================
-         NAVIGATION
-    ================================= -->
-
-    <nav class="navbar">
-
+    <nav class="navbar" aria-label="मुख्य नेभिगेसन">
         <div class="nav-container">
-
-            <a href="#">HOME</a>
-
-            <a href="#about">OVERVIEW</a>
-
-            <a href="#members">शिक्षक</a>
-
-            <a href="#facilities">सुविधाहरू</a>
-
-            <a href="#academics">ACADEMICS</a>
-
-          
-
-            <a href="#gallery">गतिबिधि</a>
-
-            <a href="#contact">सम्पर्क</a>
-
-            
-
+            <button class="nav-toggle" type="button" aria-label="मेनु खोल्नुहोस्" aria-expanded="false" aria-controls="nav-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="active">HOME</a>
+                <a href="#about">OVERVIEW</a>
+                <a href="#members">शिक्षक</a>
+                <a href="#facilities">सुविधाहरू</a>
+                <a href="#academics">ACADEMICS</a>
+                <a href="#gallery">गतिविधिहरु</a>
+                <a href="#contact">सम्पर्क</a>
+            </div>
         </div>
-
     </nav>
 
-
-
-    <!-- ================================
-         HERO SECTION
-    ================================= -->
-
-    <section class="hero">
-
-        <img
-            src="building1.png"
-            alt="Shree Nilgiri Secondary School"
-        >
-
-        <div class="hero-content">
-
-            <h2>Welcome to Our School</h2>
-
-            <p>
-                ज्ञान, अनुशासन र उत्कृष्टताको माध्यमबाट
-                उज्ज्वल भविष्य निर्माण गरौं।
-            </p>
-
-            <a
-                href="#about"
-                class="hero-button"
-            >
-                Explore More
-            </a>
-
-        </div>
-
-    </section>
-
-
-
-    <!-- ================================
-         ABOUT SECTION
-    ================================= -->
-
-    <section
-        id="about"
-        class="about section"
-    >
-
-        <div class="section-title">
-
-            <h2>बिद्यालयको बारे </h2>
-
-            
-
-        </div>
-
-
-        <div class="about-content">
-
-
-            <div class="about-text">
-
-                <h3>
-                    श्री निलगिरी मा.वि मा स्वागत छ
-                </h3>
-
-                <p>
-                    हाम्रो विद्यालय गुणस्तरीय शिक्षा, अनुशासन,
-                    सिर्जनशीलता र विद्यार्थीको सर्वाङ्गीण विकासमा
-                    केन्द्रित एक शैक्षिक संस्था हो।
-                </p>
-
-                <p>
-                    विद्यार्थीहरूलाई आधुनिक शिक्षा तथा व्यवहारिक
-                    ज्ञान प्रदान गर्दै उज्ज्वल भविष्यका लागि तयार
-                    पार्नु हाम्रो मुख्य उद्देश्य हो।
-                </p>
-
-                <a
-                    href="#"
-                    class="read-more"
-                >
-                    थप जानकारी 
-                </a>
-
+    <main id="main">
+        <section id="home" class="hero">
+            <img src="building1.png" alt="श्री निलगिरी माध्यमिक विद्यालयको भवन">
+            <div class="hero-content">
+                <h2>Welcome to Our School</h2>
+                <p>ज्ञान, अनुशासन र उत्कृष्टताको माध्यमबाट उज्ज्वल भविष्य निर्माण गरौं।</p>
+                <a href="#about" class="hero-button">Explore More</a>
             </div>
+        </section>
 
-
-            <div class="about-image">
-
-                <img
-                    src="school2.jpg"
-                    alt="Our School"
-                >
-
+        <section id="about" class="about section">
+            <div class="section-title">
+                <h2>विद्यालयको बारे</h2>
             </div>
-
-        </div>
-
-    </section>
-
-
-
-    <!-- ================================
-         STAFF / TEACHERS SECTION
-    ================================= -->
-
-    <section
-        id="members"
-        class="staff-section"
-    >
-
-        <div class="section-title">
-
-            <h2>शिक्षक तथा कर्मचारी</h2>
-
-            <p>
-                हाम्रा दक्ष्य तथा अनुभवी शिक्षक / शिक्षिका तथा कर्मचारीहरु 
-            </p>
-
-        </div>
-
-
-        <div class="staff-carousel">
-
-            <div class="staff-track">
-
-
-                <!-- STAFF 1 -->
-
-                <div class="staff-card">
-
-                    <img
-                        src="homkhanal.jpg"
-                        alt="होमप्रसाद खनाल"
-                    >
-
-                    <h3>होमप्रसाद खनाल</h3>
-
-                    <p>शिक्षक</p>
-
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>श्री निलगिरी मा.वि. मा स्वागत छ</h3>
+                    <p>हाम्रो विद्यालय गुणस्तरीय शिक्षा, अनुशासन, सिर्जनशीलता र विद्यार्थीको सर्वाङ्गीण विकासमा केन्द्रित एक शैक्षिक संस्था हो।</p>
+                    <p>विद्यार्थीहरूलाई आधुनिक शिक्षा तथा व्यवहारिक ज्ञान प्रदान गर्दै उज्ज्वल भविष्यका लागि तयार पार्नु हाम्रो मुख्य उद्देश्य हो।</p>
+                    <a href="#academics" class="read-more">थप जानकारी</a>
                 </div>
-
-
-
-                <!-- STAFF 2 -->
-
-                <div class="staff-card">
-
-                    <img
-                        src="medanikhanaal.jpg"
-                        alt="Teacher 2"
-                    >
-
-                    <h3>मेदनी प्रसाद खनाल</h3>
-
-                    <p>शिक्षक</p>
-
+                <div class="about-image">
+                    <img src="school2.jpg" alt="विद्यालय परिसर" loading="lazy">
                 </div>
-
-
-
-                <!-- STAFF 3 -->
-
-                <div class="staff-card">
-
-                    <img
-                        src="dhanyaregmi.jpg"
-                        alt="Teacher 3"
-                    >
-
-                    <h3>धन्य रेग्मी </h3>
-
-                    <p>शिक्षक</p>
-
-                </div>
-
-
-
-                <!-- STAFF 4 -->
-
-                <div class="staff-card">
-
-                    <img
-                        src="ramojha.jpg"
-                        alt="Teacher 4"
-                    >
-
-                    <h3>राम ओझा </h3>
-
-                    <p>शिक्षक</p>
-
-                </div>
-
-
-
-                <!-- STAFF 5 -->
-
-                <div class="staff-card">
-
-                    <img
-                        src="somlamichane.jpg"
-                        alt="Teacher 5"
-                    >
-
-                    <h3>सोम प्रसाद लामिछाने </h3>
-
-                    <p>शिक्षक</p>
-
-                </div>
-
-
-
-                <!-- STAFF 6 -->
-
-                <div class="staff-card">
-
-                    <img
-                        src="photos/teacher6.jpg"
-                        alt="Teacher 6"
-                    >
-
-                    <h3>Teacher Name</h3>
-
-                    <p>Teacher</p>
-
-                </div>
-
-
-
-                <!-- STAFF 7 -->
-
-                <div class="staff-card">
-
-                    <img
-                        src="photos/teacher7.jpg"
-                        alt="Teacher 7"
-                    >
-
-                    <h3>Teacher Name</h3>
-
-                    <p>Teacher</p>
-
-                </div>
-
-
-
-                <!-- STAFF 8 -->
-
-                <div class="staff-card">
-
-                    <img
-                        src="photos/teacher8.jpg"
-                        alt="Teacher 8"
-                    >
-
-                    <h3>Teacher Name</h3>
-
-                    <p>Teacher</p>
-
-                </div>
-
-
-
-                <!-- STAFF 9 -->
-
-                <div class="staff-card">
-
-                    <img
-                        src="photos/teacher9.jpg"
-                        alt="Teacher 9"
-                    >
-
-                    <h3>Teacher Name</h3>
-
-                    <p>Teacher</p>
-
-                </div>
-
-
-
-                <!-- STAFF 10 -->
-
-                <div class="staff-card">
-
-                    <img
-                        src="photos/teacher10.jpg"
-                        alt="Teacher 10"
-                    >
-
-                    <h3>Teacher Name</h3>
-
-                    <p>Teacher</p>
-
-                </div>
-
-
-
-                <!-- STAFF 11 -->
-
-                <div class="staff-card">
-
-                    <img
-                        src="photos/teacher11.jpg"
-                        alt="Teacher 11"
-                    >
-
-                    <h3>Teacher Name</h3>
-
-                    <p>Teacher</p>
-
-                </div>
-
-
-
-                <!-- STAFF 12 -->
-
-                <div class="staff-card">
-
-                    <img
-                        src="photos/teacher12.jpg"
-                        alt="Teacher 12"
-                    >
-
-                    <h3>Teacher Name</h3>
-
-                    <p>Teacher</p>
-
-                </div>
-
-
-
-                <!-- STAFF 13 -->
-
-                <div class="staff-card">
-
-                    <img
-                        src="photos/teacher13.jpg"
-                        alt="Teacher 13"
-                    >
-
-                    <h3>Teacher Name</h3>
-
-                    <p>Teacher</p>
-
-                </div>
-
-
-
-                <!-- STAFF 14 -->
-
-                <div class="staff-card">
-
-                    <img
-                        src="photos/teacher14.jpg"
-                        alt="Teacher 14"
-                    >
-
-                    <h3>Teacher Name</h3>
-
-                    <p>Teacher</p>
-
-                </div>
-
-
-
-                <!-- STAFF 15 -->
-
-                <div class="staff-card">
-
-                    <img
-                        src="photos/teacher15.jpg"
-                        alt="Teacher 15"
-                    >
-
-                    <h3>Teacher Name</h3>
-
-                    <p>Teacher</p>
-
-                </div>
-
-
-
-                <!-- STAFF 16 -->
-
-                <div class="staff-card">
-
-                    <img
-                        src="photos/teacher16.jpg"
-                        alt="Teacher 16"
-                    >
-
-                    <h3>Teacher Name</h3>
-
-                    <p>Teacher</p>
-
-                </div>
-
-
-
-                <!-- STAFF 17 -->
-
-                <div class="staff-card">
-
-                    <img
-                        src="photos/teacher17.jpg"
-                        alt="Teacher 17"
-                    >
-
-                    <h3>Teacher Name</h3>
-
-                    <p>Teacher</p>
-
-                </div>
-
-
-
-                <!-- STAFF 18 -->
-
-                <div class="staff-card">
-
-                    <img
-                        src="photos/teacher18.jpg"
-                        alt="Teacher 18"
-                    >
-
-                    <h3>Teacher Name</h3>
-
-                    <p>Teacher</p>
-
-                </div>
-
-
-
-                <!-- STAFF 19 -->
-
-                <div class="staff-card">
-
-                    <img
-                        src="photos/teacher19.jpg"
-                        alt="Teacher 19"
-                    >
-
-                    <h3>Teacher Name</h3>
-
-                    <p>Teacher</p>
-
-                </div>
-
-
-
-                <!-- STAFF 20 -->
-
-                <div class="staff-card">
-
-                    <img
-                        src="photos/teacher20.jpg"
-                        alt="Teacher 20"
-                    >
-
-                    <h3>Teacher Name</h3>
-
-                    <p>Teacher</p>
-
-                </div>
-
-
-
-                <!-- STAFF 21 -->
-
-                <div class="staff-card">
-
-                    <img
-                        src="photos/teacher21.jpg"
-                        alt="Teacher 21"
-                    >
-
-                    <h3>Teacher Name</h3>
-
-                    <p>Teacher</p>
-
-                </div>
-
-
-
-                <!-- STAFF 22 -->
-
-                <div class="staff-card">
-
-                    <img
-                        src="photos/teacher22.jpg"
-                        alt="Teacher 22"
-                    >
-
-                    <h3>Teacher Name</h3>
-
-                    <p>Teacher</p>
-
-                </div>
-
-
             </div>
+        </section>
 
-        </div>
-
-    </section>
-
-
-
-    <!-- ================================
-         FACILITIES SECTION
-    ================================= -->
-
-    <section
-        id="facilities"
-        class="facilities section"
-    >
-
-        <div class="section-title">
-
-            <h2>हाम्रा सुविधाहरु </h2>
-
-            
-
-        </div>
-
-
-        <div class="facility-container">
-
-
-            <div class="facility-card">
-
-                <div class="facility-icon">
-                    📚
+        <section id="members" class="staff-section">
+            <div class="section-title">
+                <h2>शिक्षक तथा कर्मचारी</h2>
+                <p>हाम्रा दक्ष तथा अनुभवी शिक्षक / शिक्षिका तथा कर्मचारीहरु</p>
+            </div>
+            <div class="staff-carousel" aria-label="शिक्षक तथा कर्मचारीहरूको सूची">
+                <div class="staff-track">
+                    <div class="staff-card">
+                        <img src="homkhanal.jpg" alt="होमप्रसाद खनाल" loading="lazy">
+                        <h3>होमप्रसाद खनाल</h3>
+                        <p>शिक्षक</p>
+                    </div>
+                    <div class="staff-card">
+                        <img src="medanikhanaal.jpg" alt="मेदनी प्रसाद खनाल" loading="lazy">
+                        <h3>मेदनी प्रसाद खनाल</h3>
+                        <p>शिक्षक</p>
+                    </div>
+                    <div class="staff-card">
+                        <img src="dhanyaregmi.jpg" alt="धन्य रेग्मी" loading="lazy">
+                        <h3>धन्य रेग्मी</h3>
+                        <p>शिक्षक</p>
+                    </div>
+                    <div class="staff-card">
+                        <img src="ramojha.jpg" alt="राम ओझा" loading="lazy">
+                        <h3>राम ओझा</h3>
+                        <p>शिक्षक</p>
+                    </div>
+                    <div class="staff-card">
+                        <img src="somlamichane.jpg" alt="सोम प्रसाद लामिछाने" loading="lazy">
+                        <h3>सोम प्रसाद लामिछाने</h3>
+                        <p>शिक्षक</p>
+                    </div>
                 </div>
-
-                <h3>पुस्तकालय</h3>
-
-                <p>
-                    विद्यार्थीका लागि विभिन्न
-                    पुस्तक तथा अध्ययन सामग्री।
-                </p>
-
             </div>
+        </section>
 
-
-
-            <div class="facility-card">
-
-                <div class="facility-icon">
-                    💻
+        <section id="facilities" class="facilities section">
+            <div class="section-title">
+                <h2>हाम्रा सुविधाहरु</h2>
+            </div>
+            <div class="facility-container">
+                <div class="facility-card">
+                    <div class="facility-icon" aria-hidden="true">📚</div>
+                    <h3>पुस्तकालय</h3>
+                    <p>विद्यार्थीका लागि विभिन्न पुस्तक तथा अध्ययन सामग्री।</p>
                 </div>
-
-                <h3>कम्पुटर प्रयोगशाला</h3>
-
-                <p>
-                    आधुनिक कम्प्युटर तथा प्रविधिमा
-                    आधारित अध्ययन।
-                </p>
-
-            </div>
-
-
-
-            <div class="facility-card">
-
-                <div class="facility-icon">
-                    🔬
+                <div class="facility-card">
+                    <div class="facility-icon" aria-hidden="true">💻</div>
+                    <h3>कम्पुटर प्रयोगशाला</h3>
+                    <p>आधुनिक कम्प्युटर तथा प्रविधिमा आधारित अध्ययन।</p>
                 </div>
-
-                <h3>बिज्ञान प्रयोगशाला</h3>
-
-                <p>
-                    प्रयोगात्मक सिकाइका लागि
-                    आधुनिक प्रयोगशाला।
-                </p>
-
-            </div>
-
-
-
-            <div class="facility-card">
-
-                <div class="facility-icon">
-                    ⚽
+                <div class="facility-card">
+                    <div class="facility-icon" aria-hidden="true">🔬</div>
+                    <h3>विज्ञान प्रयोगशाला</h3>
+                    <p>प्रयोगात्मक सिकाइका लागि आधुनिक प्रयोगशाला।</p>
                 </div>
-
-                <h3>खेलकुद</h3>
-
-                <p>
-                    विद्यार्थीको शारीरिक तथा
-                    मानसिक विकासका लागि खेलकुद।
-                </p>
-
+                <div class="facility-card">
+                    <div class="facility-icon" aria-hidden="true">⚽</div>
+                    <h3>खेलकुद</h3>
+                    <p>विद्यार्थीको शारीरिक तथा मानसिक विकासका लागि खेलकुद।</p>
+                </div>
             </div>
+        </section>
 
-
-        </div>
-
-    </section>
-
-
-
-    <!-- ================================
-         ACADEMICS SECTION
-    ================================= -->
-
-    <section
-        id="academics"
-        class="section"
-    >
-
-        <div class="section-title">    
-            
-            <h2>शैक्षिक प्रतिबध्ता </h2>
-
-        </div>
-
-
-        <div class="about-content">
-
-            <div class="about-text">
-
-                <h3>
-                      गुणस्तरीय शिक्षा
-                </h3>
-
-                <h3> दक्ष्य जनशक्ति</h3>
-                <h3> शान्त बातावरण</h3>
-                <h3>ब्यबरिक शिक्षा</h3>
-
-                
-
+        <section id="academics" class="section">
+            <div class="section-title">
+                <h2>शैक्षिक प्रतिबद्धता</h2>
             </div>
-
-
-            <div class="about-image">
-
-                <img
-                    src="school.jpg"
-                    alt="Academic Activities"
-                >
-
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>गुणस्तरीय शिक्षा</h3>
+                    <ul class="academics-list">
+                        <li>गुणस्तरीय शिक्षा</li>
+                        <li>दक्ष जनशक्ति</li>
+                        <li>शान्त वातावरण</li>
+                        <li>व्यावहारिक शिक्षा</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="school.jpg" alt="शैक्षिक गतिविधि" loading="lazy">
+                </div>
             </div>
+        </section>
 
-        </div>
-
-    </section>
-
-
-
-    
-
-
-
-    <!-- ================================
-         GALLERY SECTION
-    ================================= -->
-
-    <section
-        id="gallery"
-        class="gallery section"
-    >
-
-        <div class="section-title">
-
-            <h2>गतिविधिहरु </h2>
-
-        </div>
-
-
-       <div class="gallery-container">
-
-    <img src="gallery1.jpg" alt="School">
-    <img src="gallery2.jpg" alt="School Activity">
-    <img src="gallery3.jpg" alt="School Event">
-    <img src="gallery4.jpg" alt="Students">
-    <img src="gallery5.jpg" alt="Classroom">
-    <img src="gallery6.jpg" alt="Sports">
-    <img src="gallery7.jpg" alt="School Program">
-    <img src="gallery8.jpg" alt="Teachers">
-    <img src="gallery9.jpg" alt="School Event">
-    <img src="gallery10.jpg" alt="School Event">
-    <img src="gallery11.jpg" alt="School Event">
-    <img src="gallery12.jpg" alt="School Event">
-   
-    
-
-</div>
-
-
-
-    <!-- ================================
-         CONTACT SECTION
-    ================================= -->
-
-    <section
-        id="contact"
-        class="contact section"
-    >
-
-        <div class="section-title">
-
-            <h2>सम्पर्क</h2>
-
-        </div>
-
-
-        <div class="contact-container">
-
-
-            <div class="contact-info">
-
-                <h3>
-                    श्री निलगिरी माध्यमिक बिद्यालय
-                </h3>
-
-                <p>
-                    Location: Hilihang-5, Panchthar, Nepal
-                </p>
-
-                <p>
-                 Contact: 9852681656
-                </p>
-
-                <p>
-                    E-mail: subhangnilgiri3@gmail.com
-                </p>
-
+        <section id="gallery" class="gallery section">
+            <div class="section-title">
+                <h2>गतिविधिहरु</h2>
             </div>
-
-
-
-            <div class="contact-message">
-
-                <h3>
-                    थप जानकारीका लागि
-                </h3>
-
-                <p>
-                    विद्यालयसम्बन्धी जानकारीका लागि
-                    हामीलाई सम्पर्क गर्नुहोस्।
-                </p>
-
-                <button>
-                    Contact School
-                </button>
-
+            <div class="gallery-container">
+                <button class="gallery-item" type="button" aria-label="तस्बिर १ ठूलो बनाउनुहोस्"><img src="gallery1.jpg" alt="विद्यालय गतिविधि १" loading="lazy"></button>
+                <button class="gallery-item" type="button" aria-label="तस्बिर २ ठूलो बनाउनुहोस्"><img src="gallery2.jpg" alt="विद्यालय गतिविधि २" loading="lazy"></button>
+                <button class="gallery-item" type="button" aria-label="तस्बिर ३ ठूलो बनाउनुहोस्"><img src="gallery3.jpg" alt="विद्यालय गतिविधि ३" loading="lazy"></button>
+                <button class="gallery-item" type="button" aria-label="तस्बिर ४ ठूलो बनाउनुहोस्"><img src="gallery4.jpg" alt="विद्यार्थीहरू" loading="lazy"></button>
+                <button class="gallery-item" type="button" aria-label="तस्बिर ५ ठूलो बनाउनुहोस्"><img src="gallery5.jpg" alt="कक्षाकोठा" loading="lazy"></button>
+                <button class="gallery-item" type="button" aria-label="तस्बिर ६ ठूलो बनाउनुहोस्"><img src="gallery6.jpg" alt="खेलकुद गतिविधि" loading="lazy"></button>
+                <button class="gallery-item" type="button" aria-label="तस्बिर ७ ठूलो बनाउनुहोस्"><img src="gallery7.jpg" alt="विद्यालय कार्यक्रम" loading="lazy"></button>
+                <button class="gallery-item" type="button" aria-label="तस्बिर ८ ठूलो बनाउनुहोस्"><img src="gallery8.jpg" alt="शिक्षकहरू" loading="lazy"></button>
+                <button class="gallery-item" type="button" aria-label="तस्बिर ९ ठूलो बनाउनुहोस्"><img src="gallery9.jpg" alt="विद्यालय गतिविधि ९" loading="lazy"></button>
+                <button class="gallery-item" type="button" aria-label="तस्बिर १० ठूलो बनाउनुहोस्"><img src="gallery10.jpg" alt="विद्यालय गतिविधि १०" loading="lazy"></button>
+                <button class="gallery-item" type="button" aria-label="तस्बिर ११ ठूलो बनाउनुहोस्"><img src="gallery11.jpg" alt="विद्यालय गतिविधि ११" loading="lazy"></button>
+                <button class="gallery-item" type="button" aria-label="तस्बिर १२ ठूलो बनाउनुहोस्"><img src="gallery12.jpg" alt="विद्यालय गतिविधि १२" loading="lazy"></button>
             </div>
+        </section>
 
-
-        </div>
-
-    </section>
-
-
-
-    <!-- ================================
-         FOOTER
-    ================================= -->
+        <section id="contact" class="contact section">
+            <div class="section-title">
+                <h2>सम्पर्क</h2>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>श्री निलगिरी माध्यमिक विद्यालय</h3>
+                    <p><strong>स्थान:</strong> Hilihang-5, Panchthar, Nepal</p>
+                    <p><strong>सम्पर्क:</strong> <a href="tel:+9779852681656">9852681656</a></p>
+                    <p><strong>इमेल:</strong> <a href="mailto:subhangnilgiri3@gmail.com">subhangnilgiri3@gmail.com</a></p>
+                </div>
+                <div class="contact-message">
+                    <h3>थप जानकारीका लागि</h3>
+                    <p>विद्यालयसम्बन्धी जानकारीका लागि हामीलाई सम्पर्क गर्नुहोस्।</p>
+                    <a class="contact-button" href="mailto:subhangnilgiri3@gmail.com?subject=%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%AF%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A5%80%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80">Contact School</a>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <footer class="footer">
-
-
         <div class="footer-content">
-
-
             <div>
-
-                <h3>
-                    Shree Nilgiri Secondary School
-                </h3>
-
-                <p>
-                    ज्ञान, अनुशासन र उत्कृष्टताको
-                    माध्यमबाट उज्ज्वल भविष्य।
-                </p>
-
+                <h3>Shree Nilgiri Secondary School</h3>
+                <p>ज्ञान, अनुशासन र उत्कृष्टताको माध्यमबाट उज्ज्वल भविष्य।</p>
             </div>
-
-
-
             <div>
-
-                <h3>
-                    Quick Links
-                </h3>
-
-                <a href="#about">
-                    About
-                </a>
-
-                <a href="#members">
-                    Teachers
-                </a>
-
-                <a href="#facilities">
-                    Facilities
-                </a>
-
-                
-
-                <a href="#gallery">
-                    Gallery
-                </a>
-
-                <a href="#contact">
-                    Contact
-                </a>
-
+                <h3>Quick Links</h3>
+                <a href="#about">About</a>
+                <a href="#members">Teachers</a>
+                <a href="#facilities">Facilities</a>
+                <a href="#academics">Academics</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact</a>
             </div>
-
-
-
             <div>
-
-                <h3>
-                    Contact
-                </h3>
-
-                <p>
-                    Hilihang-5, Panchthar
-                </p>
-
-                <p>
-                 9852681656
-                </p>
-
+                <h3>Contact</h3>
+                <p>Hilihang-5, Panchthar</p>
+                <p><a href="tel:+9779852681656">9852681656</a></p>
+                <p><a href="mailto:subhangnilgiri3@gmail.com">subhangnilgiri3@gmail.com</a></p>
             </div>
-
-
         </div>
-
-
-
         <div class="copyright">
-
-            <p>
-                © 2026 Shree Nilgiri Secondary School.
-                All Rights Reserved. 
-            </p>
-
+            <p>© <span id="copyright-year">2026</span> Shree Nilgiri Secondary School. All Rights Reserved.</p>
         </div>
-
-
     </footer>
 
-
-
-    <!-- JAVASCRIPT -->
+    <dialog class="lightbox" id="lightbox" aria-label="तस्बिर हेर्नुहोस्">
+        <button class="lightbox-close" type="button" aria-label="बन्द गर्नुहोस्">&times;</button>
+        <button class="lightbox-nav lightbox-prev" type="button" aria-label="अघिल्लो तस्बिर">&#8249;</button>
+        <figure>
+            <img id="lightbox-image" src="" alt="">
+            <figcaption id="lightbox-caption"></figcaption>
+        </figure>
+        <button class="lightbox-nav lightbox-next" type="button" aria-label="अर्को तस्बिर">&#8250;</button>
+    </dialog>
 
     <script src="script.js"></script>
-
 </body>
-
 </html>
