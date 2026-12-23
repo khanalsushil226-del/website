@@ -117,7 +117,7 @@ section[id] {
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
 }
 
-.live-date-box h3 {
+.live-date-box .date-day {
     font-size: 15px;
     margin-bottom: 2px;
 }
@@ -536,6 +536,82 @@ section[id] {
 
 .contact-message p {
     margin-bottom: 22px;
+}
+
+.map-link {
+    display: inline-block;
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+.contact-form {
+    display: grid;
+    gap: 14px;
+}
+
+.form-row {
+    display: grid;
+    gap: 6px;
+}
+
+.form-row label {
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.form-row input,
+.form-row textarea {
+    width: 100%;
+    padding: 11px 13px;
+    font: inherit;
+    font-size: 16px;
+    color: var(--text);
+    background: #fff;
+    border: 1px solid #cfd6e0;
+    border-radius: 6px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-row input:focus,
+.form-row textarea:focus {
+    outline: none;
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(7, 83, 154, 0.15);
+}
+
+.form-row textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.form-status {
+    margin: 0;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.form-status.error {
+    background: #fdecea;
+    color: #a12622;
+}
+
+.form-status.success {
+    background: #e7f6ec;
+    color: #1a6b36;
+}
+
+.contact-form .contact-button {
+    margin-top: 4px;
+    justify-self: start;
+}
+
+.form-hint {
+    margin: 0;
+    color: var(--muted);
+    font-size: 13px !important;
 }
 
 .footer {

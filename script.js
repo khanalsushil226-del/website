@@ -244,3 +244,38 @@ document.addEventListener("keydown", (event) => {
     if (event.key === "ArrowLeft") showLightbox(currentIndex - 1);
     if (event.key === "ArrowRight") showLightbox(currentIndex + 1);
 });
+
+const schoolEmail = "subhangnilgiri3@gmail.com";
+const contactForm = document.getElementById("contact-form");
+const formStatus = document.getElementById("form-status");
+
+function buildMailtoLink(name, replyEmail, subject, message) {
+    const body = `नाम: ${name}\nइमेल: ${replyEmail}\n\n${message}`;
+    return `mailto:${schoolEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
+
+function showFormStatus(message, state) {
+    formStatus.textContent = message;
+    formStatus.className = `form-status ${state}`;
+    formStatus.hidden = false;
+}
+
+contactForm.addEventListener("input", () => {
+    if (formStatus.classList.contains("error")) formStatus.hidden = true;
+});
+
+contactForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const name = document.getElementById("contact-name").value.trim();
+    const replyEmail = document.getElementById("contact-reply").value.trim();
+    const subject = document.getElementById("contact-subject").value.trim();
+    const message = document.getElementById("contact-body").value.trim();
+
+    if (!name || !replyEmail || !subject || !message) {
+        showFormStatus("कृपया सबै फाँटहरू भर्नुहोस्। / Please fill in all fields.", "error");
+        return;
+    }
+
+    showFormStatus("तपाईंको इमेल एपमा सन्देश तयार भएको छ। पठाउन 'Send' थिच्नुहोस्। / Your message is ready in your email app — press Send to deliver it.", "success");
+    window.location.href = buildMailtoLink(name, replyEmail, subject, message);
+});

@@ -7,7 +7,7 @@
     <meta name="theme-color" content="#142f5b">
     <title>श्री निलगिरी माध्यमिक विद्यालय | Shree Nilgiri Secondary School</title>
     <link rel="icon" type="image/png" href="logo.png">
-    <link rel="stylesheet" href="style.css?v=2">
+    <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
     <a class="skip-link" href="#main">मुख्य सामग्रीमा जानुहोस्</a>
@@ -23,7 +23,7 @@
             </div>
 
             <div class="live-date-box">
-                <h3 id="live-day">आज</h3>
+                <p class="date-day" id="live-day">आज</p>
                 <p id="live-date">२०८३ पुष ८ गते</p>
                 <span id="live-time">००:००:०० बजे</span>
                 <small id="academic-session">शैक्षिक सत्र: २०८३</small>
@@ -147,7 +147,6 @@
             </div>
             <div class="about-content">
                 <div class="about-text">
-                    <h3>गुणस्तरीय शिक्षा</h3>
                     <ul class="academics-list">
                         <li>गुणस्तरीय शिक्षा</li>
                         <li>दक्ष जनशक्ति</li>
@@ -191,11 +190,32 @@
                     <p><strong>स्थान:</strong> Hilihang-5, Panchthar, Nepal</p>
                     <p><strong>सम्पर्क:</strong> <a href="tel:+9779852681656">9852681656</a></p>
                     <p><strong>इमेल:</strong> <a href="mailto:subhangnilgiri3@gmail.com">subhangnilgiri3@gmail.com</a></p>
+                    <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Shree+Nilgiri+Secondary+School+Hilihang-5+Panchthar+Nepal" target="_blank" rel="noopener noreferrer">नक्सा हेर्नुहोस् / View on Map ↗</a>
                 </div>
                 <div class="contact-message">
                     <h3>थप जानकारीका लागि</h3>
-                    <p>विद्यालयसम्बन्धी जानकारीका लागि हामीलाई सम्पर्क गर्नुहोस्।</p>
-                    <a class="contact-button" href="mailto:subhangnilgiri3@gmail.com?subject=%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%AF%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A5%80%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80">Contact School</a>
+                    <p>विद्यालयसम्बन्धी जानकारीका लागि हामीलाई सन्देश पठाउनुहोस्।</p>
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-row">
+                            <label for="contact-name">नाम / Name</label>
+                            <input id="contact-name" name="name" type="text" autocomplete="name" placeholder="तपाईंको नाम" required maxlength="100">
+                        </div>
+                        <div class="form-row">
+                            <label for="contact-reply">इमेल / Reply email</label>
+                            <input id="contact-reply" name="replyEmail" type="email" autocomplete="email" placeholder="name@example.com" required maxlength="150">
+                        </div>
+                        <div class="form-row">
+                            <label for="contact-subject">विषय / Subject</label>
+                            <input id="contact-subject" name="subject" type="text" placeholder="सन्देशको विषय" required maxlength="120">
+                        </div>
+                        <div class="form-row">
+                            <label for="contact-body">सन्देश / Message</label>
+                            <textarea id="contact-body" name="body" rows="5" placeholder="तपाईंको सन्देश लेख्नुहोस्..." required maxlength="2000"></textarea>
+                        </div>
+                        <p class="form-status" id="form-status" role="status" hidden></p>
+                        <button type="submit" class="contact-button">इमेल पठाउनुहोस् / Send Email</button>
+                        <p class="form-hint">यसले तपाईंको इमेल एप खोल्नेछ। सन्देश पठाउन एपमा “Send” थिच्नुहोस्।</p>
+                    </form>
                 </div>
             </div>
         </section>
@@ -238,6 +258,6 @@
         <button class="lightbox-nav lightbox-next" type="button" aria-label="अर्को तस्बिर">&#8250;</button>
     </dialog>
 
-    <script src="script.js?v=2"></script>
+    <script src="script.js?v=4"></script>
 </body>
 </html>
